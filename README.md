@@ -466,6 +466,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - [Anthropic Skills Repository](https://github.com/anthropics/skills) - Official example skills
 - [Claude Community](https://community.anthropic.com) - Discuss skills with other users
 - [Skills Marketplace](https://claude.ai/marketplace) - Discover and share skills
+- [Free Skills for Claude](https://claudefreeskills.com/) - Free directory of MIT and Apache-2.0 Claude skills ranked by install counts, with licence and script checks and one-ZIP downloads.
 
 ### Inspiration & Use Cases
 
